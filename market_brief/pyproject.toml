@@ -1,0 +1,25 @@
+[project]
+name = "market_brief"
+version = "0.1.0"
+description = "market_brief using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools,google-genai]>=1.15.47,<2.0.0"
+]
+
+[project.scripts]
+market_brief = "market_brief.main:run"
+run_crew = "market_brief.main:run"
+train = "market_brief.main:train"
+replay = "market_brief.main:replay"
+test = "market_brief.main:test"
+run_with_trigger = "market_brief.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
+project_id = "d610d316-2c22-4bee-884e-fb3178970717"

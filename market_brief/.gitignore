@@ -1,0 +1,14 @@
+# secrets
+.env
+
+# local environment
+.venv/
+__pycache__/
+*.pyc
+
+# crewai local state
+.crewai/
+
+# OS noise
+.DS_Store
+Thumbs.db
